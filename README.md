@@ -1,10 +1,10 @@
-# HeheAdSDK Specs
+# JoyBidAdSDK Specs
 
 私有 CocoaPods Spec Repo（真正按需：每个 Pod 独立 CDN zip）。
 
 - 远程：https://github.com/hehesdk/ios-sdk-specs
 - CDN：https://res.wooymoon.com/sdk/release/ios/
-- 当前套装：`0.2.11`
+- 当前套装：`0.3.0`
 - 方案：`H-Adaptor/docs/按需分发_主仓_SpecRepo_CDN.md`
 
 ## 宿主
@@ -15,12 +15,12 @@ source 'https://github.com/hehesdk/ios-sdk-specs.git'
 
 target 'YourApp' do
   use_frameworks! :linkage => :static
-  pod 'HeheAdMobAdapter', '0.2.11'
+  pod 'JoyBidAdMobAdapter', '0.3.0'
 end
 ```
 
 | Pod | 说明 |
 | --- | --- |
-| `HeheSDK` | Core |
-| `HeheAdMobAdapter` 等 | 按需 Adapter |
-| `HeheAdSDK` | Deprecated 整包 |
+| `JoyBidSDK` | Core |
+| `JoyBidAdMobAdapter` 等 | 按需 Adapter |
+| `JoyBidAdSDK` | Deprecated 整包 |
