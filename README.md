@@ -4,7 +4,7 @@
 
 - 远程：https://github.com/hehesdk/ios-sdk-specs
 - CDN：https://res.wooymoon.com/sdk/release/ios/
-- 当前套装：`0.3.0`
+- 当前套装：`0.3.1`
 - 方案：`H-Adaptor/docs/按需分发_主仓_SpecRepo_CDN.md`
 
 ## 宿主
@@ -15,7 +15,7 @@ source 'https://github.com/hehesdk/ios-sdk-specs.git'
 
 target 'YourApp' do
   use_frameworks! :linkage => :static
-  pod 'JoyBidAdMobAdapter', '0.3.0'
+  pod 'JoyBidAdMobAdapter', '0.3.1'
 end
 ```
 
