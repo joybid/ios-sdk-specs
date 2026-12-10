@@ -2,9 +2,9 @@ Pod::Spec.new do |s|
   s.name             = 'HeheAdMobAdapter'
   s.version          = '0.2.9'
   s.summary          = 'Hehe HeheAdMobAdapter mediation adapter'
-  s.homepage         = 'https://github.com/hehesdk/ios-sdk-release'
+  s.homepage         = 'https://github.com/joybid/ios-sdk-release'
   s.license          = { :type => 'MIT' }
-  s.author           = { 'Hehe' => 'support@hehessp.com' }
+  s.author           = { 'Hehe' => 'support@joybid.com' }
   s.platform         = :ios, '13.0'
   s.swift_version    = '5.0'
   s.static_framework = true

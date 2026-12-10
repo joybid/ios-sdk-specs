@@ -2,7 +2,7 @@
 
 私有 CocoaPods Spec Repo（真正按需：每个 Pod 独立 CDN zip）。
 
-- 远程：https://github.com/hehesdk/ios-sdk-specs
+- 远程：https://github.com/joybid/ios-sdk-specs
 - CDN：https://res.wooymoon.com/sdk/release/ios/
 - 当前套装：`0.3.1`
 - 方案：`H-Adaptor/docs/按需分发_主仓_SpecRepo_CDN.md`
@@ -11,7 +11,7 @@
 
 ```ruby
 source 'https://cdn.cocoapods.org/'
-source 'https://github.com/hehesdk/ios-sdk-specs.git'
+source 'https://github.com/joybid/ios-sdk-specs.git'
 
 target 'YourApp' do
   use_frameworks! :linkage => :static
