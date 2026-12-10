@@ -4,7 +4,7 @@ Pod::Spec.new do |s|
   s.summary          = 'JoyBid JoyBidMaxAdapter mediation adapter'
   s.homepage         = 'https://github.com/joybid/ios-sdk-release'
   s.license          = { :type => 'MIT' }
-  s.author           = { 'JoyBid' => 'support@joybid.com' }
+  s.author           = { 'JoyBid' => 'support@joy-bid.com' }
   s.platform         = :ios, '13.0'
   s.swift_version    = '5.0'
   s.static_framework = true
